@@ -1,6 +1,0 @@
-{
-  "appId": "com.dovashi.app",
-  "appName": "দোভাষী",
-  "webDir": "www",
-  "plugins": { "CapacitorHttp": { "enabled": true } }
-}
